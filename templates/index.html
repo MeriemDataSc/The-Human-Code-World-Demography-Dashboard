@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="{{ lang }}" dir="{{ 'rtl' if rtl else 'ltr' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le code humain</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="i18n-pending">
+
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <ol>
+      <li><a href="#couverture" class="home"><span data-i18n="nav.home"></span></a></li>
+      <li><a href="#prologue"><span class="n">00</span><span data-i18n="nav.prologue"></span></a></li>
+      <li><a href="#ch1"><span class="n">01</span><span data-i18n="nav.ch1"></span></a></li>
+      <li><a href="#ch2"><span class="n">02</span><span data-i18n="nav.ch2"></span></a></li>
+      <li><a href="#ch3"><span class="n">03</span><span data-i18n="nav.ch3"></span></a></li>
+      <li><a href="#lab"><span class="n">04</span><span data-i18n="nav.lab"></span></a></li>
+      <li><a href="#synthese"><span class="n">05</span><span data-i18n="nav.syn"></span></a></li>
+    </ol>
+    <div class="pickers">
+      <span data-i18n="nav.focus"></span><select id="focus"></select>
+      <span data-i18n="nav.comp"></span><select id="comp"></select>
+    </div>
+    <div class="lang" id="lang">
+      <button class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" title="Langue · Language · اللغة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.6 2.6 3.9 5.6 3.9 9.2s-1.3 6.6-3.9 9.2M12 2.8C9.4 5.4 8.1 8.4 8.1 12s1.3 6.6 3.9 9.2"/></svg>
+        <span class="lang-cur">{{ {'fr':'FR','en':'EN','ar':'ع'}[lang] }}</span>
+      </button>
+      <ul class="lang-menu" role="menu">
+        <li><button role="menuitem" data-lang="fr" lang="fr">Français</button></li>
+        <li><button role="menuitem" data-lang="en" lang="en">English</button></li>
+        <li><button role="menuitem" data-lang="ar" lang="ar" dir="rtl">العربية</button></li>
+      </ul>
+    </div>
+  </div>
+  <div class="progress" id="progress"></div>
+</nav>
+
+
+<!-- ===================================================== COUVERTURE (page de départ) -->
+<header class="masthead cover" id="couverture">
+  <div class="wrap cover-inner">
+    <!-- Logo Aix-Marseille Université : déposer le fichier dans static/img/logo-amu.png (masqué tant qu'il est absent) -->
+    <img class="cover-logo" src="{{ url_for('static', filename='img/logo-amu.png') }}" alt="Aix-Marseille Université" onerror="this.hidden=true">
+    <div class="cover-main">
+      <div class="kicker" data-i18n="mast.kicker"></div>
+      <h1 data-i18n="mast.h1"></h1>
+      <p class="standfirst" data-i18n="mast.standfirst"></p>
+      <a class="btn cover-go" href="#prologue"><span data-i18n="cover.start"></span> <span aria-hidden="true" class="arr">→</span></a>
+      <div class="cover-meta">
+        <div data-i18n="mast.data"></div>
+        <div data-i18n="mast.cov"></div>
+        <div data-i18n="mast.proj"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Écran-titre affiché 5 s à l'ouverture de chaque partie (rempli par app.js) -->
+<div class="intro-card" id="intro-card" aria-live="polite">
+  <div class="wrap intro-inner">
+    <div class="intro-n"></div>
+    <div class="intro-txt">
+      <div class="intro-k"></div>
+      <h2 class="intro-t"></h2>
+      <div class="intro-bar"><i></i></div>
+    </div>
+    <!-- Chiffres clés : affichés à droite de l'écran-titre du Prologue uniquement -->
+    <div class="intro-side"><div class="kpis" id="kpis"></div></div>
+  </div>
+  <!-- Flèche « page suivante » : apparaît quand la souris approche du coin inférieur droit (Prologue) -->
+  <button class="intro-next" id="intro-next" type="button" aria-label="→">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><g class="globe"><circle cx="24" cy="24" r="17"/><ellipse cx="24" cy="24" rx="7.5" ry="17"/><path d="M7 24h34M9.5 15.5h29M9.5 32.5h29"/></g><path class="arr" d="M15 24h18M27 17.5l6.5 6.5-6.5 6.5"/></svg>
+  </button>
+</div>
+
+<!-- Flèche « diapo précédente » : coin inférieur gauche -->
+<div class="step-nav step-nav-prev" id="step-nav-prev">
+  <button class="intro-next step-prev" id="step-prev" type="button" aria-label="←">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><g class="globe"><circle cx="24" cy="24" r="17"/><ellipse cx="24" cy="24" rx="7.5" ry="17"/><path d="M7 24h34M9.5 15.5h29M9.5 32.5h29"/></g><path class="arr" d="M33 24H15M21 17.5L14.5 24l6.5 6.5"/></svg>
+  </button>
+</div>
+
+<!-- Flèche « étape suivante » des parties en diaporama -->
+<div class="step-nav" id="step-nav">
+  <span class="step-count" id="step-count"></span>
+  <button class="intro-next step-next" id="step-next" type="button" aria-label="→">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><g class="globe"><circle cx="24" cy="24" r="17"/><ellipse cx="24" cy="24" rx="7.5" ry="17"/><path d="M7 24h34M9.5 15.5h29M9.5 32.5h29"/></g><path class="arr" d="M15 24h18M27 17.5l6.5 6.5-6.5 6.5"/></svg>
+  </button>
+</div>
+
+<main class="wrap">
+
+<!-- ===================================================== PROLOGUE -->
+<section class="chapter stepped" id="prologue">
+  <div class="chapter-head">
+    <div class="chapter-num">00<small data-i18n="nav.prologue"></small></div>
+    <div>
+      <h2 data-i18n="p.h2"></h2>
+    </div>
+  </div>
+  <!-- Diaporama : 0.1 | 0.2 -->
+  <div class="steps">
+    <div class="step" data-step="1">
+      <div class="fig fig-step">
+      <div class="fig-label" data-n="0.1"></div>
+      <h3 id="map-title" data-i18n="f01.title"></h3>
+      <p class="sub" id="map-sub" data-i18n="f01.sub"></p>
+      <div class="controls"><label><span data-i18n="indicator"></span> <select id="map-var"></select></label></div>
+      <div class="player" id="map-player"></div>
+      <div class="grid map-row" style="gap:0 24px">
+        <div class="span-9"><div id="map" class="chart h480"></div></div>
+        <div class="span-3 rank" id="map-rank"></div>
+      </div>
+      <div class="source" id="map-source"></div>
+    </div>
+    </div>
+    <div class="step" data-step="2">
+      <div class="fig fig-step">
+      <div class="fig-label" data-n="0.2"></div>
+      <h3 data-i18n="f02.title"></h3>
+      <p class="sub" data-i18n="f02.sub"></p>
+      <div class="player" id="world-player"></div>
+      <!-- Course des régions (gauche) + carte synchronisée : centre de population de la région n°1 (droite) -->
+      <div class="grid world-row" style="gap:0 28px">
+        <div class="span-6 world-col"><div id="world" class="chart h420"></div></div>
+        <div class="span-6 world-col">
+          <div class="world-lead" id="world-lead"></div>
+          <div id="world-map" class="chart h420"></div>
+        </div>
+      </div>
+      <div class="source"><b data-i18n="source"></b> <span data-i18n="f02.src"></span></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== CHAPITRE 1 -->
+<section class="chapter stepped" id="ch1">
+  <div class="chapter-head">
+    <div class="chapter-num">01<small data-i18n="ch1.num"></small></div>
+    <div>
+      <h2 data-i18n="ch1.h2"></h2>
+    </div>
+  </div>
+  <!-- Diaporama : une étape = un écran ; flèche en bas à droite (ou ←/→) pour passer à la suivante -->
+  <div class="steps">
+    <div class="step step-reveal" data-step="1">
+      <div class="fig fig-step">
+      <div class="fig-label" data-n="1.1"></div>
+      <h3 data-i18n="f11.title"></h3>
+      <p class="sub" data-i18n="f11.sub"></p>
+      <div class="controls">
+        <label><span data-i18n="f11.x"></span> <select id="bub-x"></select></label>
+        <label><span data-i18n="f11.y"></span> <select id="bub-y"></select></label>
+      </div>
+      <div class="player" id="bub-player"></div>
+      <div id="bubbles" class="chart h560 chart-fill"></div>
+      <div class="source"><b data-i18n="sources"></b> <span data-i18n="f11.src"></span></div>
+      <p class="reading" data-i18n="f11.read"></p>
+          <div class="model-bar"><button type="button" class="btn-model" id="bub-model" data-i18n="model.show"></button></div>
+      </div>
+      <div class="model-note" data-model="m1"></div>
+    </div>
+    <div class="step step-center" data-step="2">
+      <div class="fig fig-step">
+      <div class="fig-label" data-n="1.2"></div>
+      <h3 data-i18n="f12.title"></h3>
+      <p class="sub" data-i18n="f12.sub"></p>
+      <div id="causes-groups" class="chart h300"></div>
+      <div class="source"><b data-i18n="source"></b> <span data-i18n="f12.src"></span></div>
+    </div>
+    </div>
+    <div class="step" data-step="3">
+      <div class="grid step-grid">
+        <div class="fig fig-step span-7">
+      <div class="fig-label" data-n="1.3"></div>
+      <h3 data-i18n="f13.title"></h3>
+      <p class="sub" data-i18n="f13.sub"></p>
+      <div class="controls">
+        <label><span data-i18n="year"></span> <select id="cause-year"></select></label>
+        <div class="seg" id="cause-mode"><button data-v="rate" class="on" data-i18n="f13.rate"></button><button data-v="abs" data-i18n="f13.abs"></button></div>
+      </div>
+      <div class="grid age-row" style="gap:0 18px">
+        <div class="span-6"><div id="age-focus" class="chart h360"></div></div>
+        <div class="span-6"><div id="age-comp" class="chart h360"></div></div>
+      </div>
+      <div class="html-legend" id="age-legend"></div>
+      <div class="source"><b data-i18n="source"></b> <span data-i18n="f13.src"></span></div>
+    </div>
+        <div class="fig fig-step span-5">
+      <div class="fig-label" data-n="1.4"></div>
+      <h3 id="tree-title" data-i18n="f14.title"></h3>
+      <p class="sub" data-i18n="f14.sub"></p>
+      <div id="cause-tree" class="chart h420 chart-fill"></div>
+      <div class="source"><b data-i18n="source"></b> <span data-i18n="f14.src"></span></div>
+    </div>
+      </div>
+    </div>
+    <div class="step" data-step="4">
+      <div class="grid step-grid">
+        <div class="span-6 col-reveal step-reveal">
+        <div class="fig fig-step">
+      <div class="fig-label" data-n="1.5"></div>
+      <h3 data-i18n="f15.title"></h3>
+      <p class="sub" data-i18n="f15.sub"></p>
+      <div class="controls"><label><span data-i18n="year"></span> <select id="imr-year"></select></label></div>
+      <div id="imr-tfr" class="chart h420 chart-fill"></div>
+      <div class="source" id="imr-tfr-src"></div>
+          <div class="model-bar"><button type="button" class="btn-model" data-i18n="model.show"></button></div>
+      </div>
+          <div class="model-note" data-model="m2"></div>
+        </div>
+        <div class="span-6 col-reveal step-reveal">
+        <div class="fig fig-step">
+      <div class="fig-label" data-n="1.6"></div>
+      <h3 data-i18n="f16.title"></h3>
+      <p class="sub" id="edu-sub"></p>
+      <div class="controls"><label><span data-i18n="variable"></span> <select id="edu-var"></select></label><label><span data-i18n="year"></span> <select id="edu-year"></select></label></div>
+      <div id="edu-tfr" class="chart h420 chart-fill"></div>
+      <div class="source" id="edu-tfr-src"></div>
+          <div class="model-bar"><button type="button" class="btn-model" data-i18n="model.show"></button></div>
+      </div>
+          <div class="model-note" data-model="m2b"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== CHAPITRE 2 -->
+<section class="chapter stepped" id="ch2">
+  <div class="chapter-head">
+    <div class="chapter-num">02<small data-i18n="ch2.num"></small></div>
+    <div>
+      <h2 data-i18n="ch2.h2"></h2>
+    </div>
+  </div>
+  <!-- Diaporama : 2.1 | 2.2 + 2.3 | 2.4 + 2.5 (+ modèle) -->
+  <div class="steps">
+    <div class="step step-center" data-step="1">
+      <div class="fig fig-step">
+      <div class="fig-label" data-n="2.1"></div>
+      <h3 data-i18n="f21.title"></h3>
+      <p class="sub" data-i18n="f21.sub"></p>
+      <div class="player" id="pyr-player"></div>
+      <div class="grid" style="gap:0 28px">
+        <div class="span-6"><div id="pyr-a" class="chart h420"></div></div>
+        <div class="span-6"><div id="pyr-b" class="chart h420"></div></div>
+      </div>
+      <div class="source"><b data-i18n="source"></b> <span data-i18n="f21.src"></span></div>
+    </div>
+    </div>
+    <div class="step" data-step="2">
+      <div class="grid step-grid">
+        <div class="fig fig-step span-7">
+      <div class="fig-label" data-n="2.2"></div>
+      <h3 data-i18n="f22.title"></h3>
+      <p class="sub" data-i18n="f22.sub"></p>
+      <div class="controls"><div class="chips" id="dep-chips"></div><select id="dep-add"></select></div>
+      <div id="dep" class="chart h420 chart-fill"></div>
+      <div class="source"><b data-i18n="source"></b> <span data-i18n="f22.src"></span></div>
+    </div>
+        <div class="fig fig-step span-5">
+      <div class="fig-label" data-n="2.3"></div>
+      <h3 data-i18n="f23.title"></h3>
+      <p class="sub" data-i18n="f23.sub"></p>
+      <div id="crossover" class="chart h420 chart-fill"></div>
+      <div class="source"><b data-i18n="source"></b> <span data-i18n="f23.src"></span></div>
+    </div>
+      </div>
+    </div>
+    <div class="step" data-step="3">
+      <div class="grid step-grid">
+        <div class="fig fig-step span-6">
+      <div class="fig-label" data-n="2.4"></div>
+      <h3 data-i18n="f24.title"></h3>
+      <p class="sub" data-i18n="f24.sub"></p>
+      <div id="aging" class="chart h420 chart-fill"></div>
+      <div class="source"><b data-i18n="source"></b> <span data-i18n="f24.src"></span></div>
+    </div>
+        <div class="span-6 col-reveal step-reveal">
+        <div class="fig fig-step">
+      <div class="fig-label" data-n="2.5"></div>
+      <h3 data-i18n="f25.title"></h3>
+      <p class="sub" data-i18n="f25.sub"></p>
+      <div id="europe" class="chart h420 chart-fill"></div>
+      <div class="source"><b data-i18n="source"></b> <span data-i18n="f25.src"></span></div>
+          <div class="model-bar"><button type="button" class="btn-model" data-i18n="model.show"></button></div>
+      </div>
+          <div class="model-note" data-model="m4"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== CHAPITRE 3 -->
+<section class="chapter stepped" id="ch3">
+  <div class="chapter-head">
+    <div class="chapter-num">03<small data-i18n="ch3.num"></small></div>
+    <div>
+      <h2 data-i18n="ch3.h2"></h2>
+    </div>
+  </div>
+  <!-- Diaporama : 3.1 + 3.2 | 3.3 | 3.4 + 3.5 | 3.6 -->
+  <div class="steps">
+    <div class="step" data-step="1">
+      <div class="grid step-grid">
+        <div class="span-7 col-reveal step-reveal">
+        <div class="fig fig-step">
+      <div class="fig-label" data-n="3.1"></div>
+      <h3 data-i18n="f31.title"></h3>
+      <p class="sub" data-i18n="f31.sub"></p>
+      <div class="controls"><div class="chips" id="div-chips"></div><select id="div-add"></select></div>
+      <div id="dividend" class="chart h420 chart-fill"></div>
+      <div class="source"><b data-i18n="source"></b> <span data-i18n="f31.src"></span></div>
+          <div class="model-bar"><button type="button" class="btn-model" data-i18n="model.show"></button></div>
+      </div>
+          <div class="model-note" data-model="m3"></div>
+        </div>
+        <div class="fig fig-step span-5">
+      <div class="fig-label" data-n="3.2"></div>
+      <h3 data-i18n="f32.title"></h3>
+      <p class="sub" data-i18n="f32.sub"></p>
+      <div id="windows" class="chart h560 chart-fill"></div>
+      <div class="source" id="windows-src"></div>
+    </div>
+      </div>
+    </div>
+    <div class="step" data-step="2">
+      <div class="fig fig-step">
+      <div class="fig-label" data-n="3.3"></div>
+      <h3 data-i18n="f33.title2"></h3>
+      <p class="sub" data-i18n="f33.sub2"></p>
+      <!-- « L'escalier » : 5 groupes de pays selon la population de 15-64 ans ; médiane par groupe + un point par pays -->
+      <div class="controls">
+        <div class="seg" id="tm-year"><button data-v="2000">2000</button><button data-v="2010">2010</button><button data-v="2023" class="on">2023</button></div>
+        <span class="stair-info" id="stair-info"></span>
+      </div>
+      <div class="grid stair-row" style="gap:0 28px">
+        <div class="span-6"><div id="stair-army" class="chart h420"></div></div>
+        <div class="span-6"><div id="stair-pubs" class="chart h420"></div></div>
+      </div>
+      <div class="source" id="tm-src"></div>
+    </div>
+    </div>
+    <div class="step" data-step="3">
+      <div class="grid step-grid">
+        <div class="span-6 col-reveal step-reveal">
+        <div class="fig fig-step">
+      <div class="fig-label" data-n="3.4"></div>
+      <h3 data-i18n="f34.title"></h3>
+      <p class="sub" data-i18n="f34.sub"></p>
+      <div class="controls"><label><span data-i18n="year"></span> <select id="army-year"></select></label></div>
+      <div id="army" class="chart h420 chart-fill"></div>
+      <div class="source" id="army-src"></div>
+          <div class="model-bar"><button type="button" class="btn-model" data-i18n="model.show"></button></div>
+      </div>
+          <div class="model-note" data-model="m6"></div>
+        </div>
+        <div class="span-6 col-reveal step-reveal">
+        <div class="fig fig-step">
+      <div class="fig-label" data-n="3.5"></div>
+      <h3 data-i18n="f35.title"></h3>
+      <p class="sub" data-i18n="f35.sub"></p>
+      <div class="controls"><label><span data-i18n="year"></span> <select id="sci-year"></select></label></div>
+      <div id="science" class="chart h420 chart-fill"></div>
+      <div class="source" id="sci-src"></div>
+          <div class="model-bar"><button type="button" class="btn-model" data-i18n="model.show"></button></div>
+      </div>
+          <div class="model-note" data-model="m5"></div>
+        </div>
+      </div>
+    </div>
+    <div class="step" data-step="4">
+      <div class="fig fig-step">
+      <div class="fig-label" data-n="3.6"></div>
+      <h3 data-i18n="f36.title"></h3>
+      <p class="sub" data-i18n="f36.sub"></p>
+      <div class="player" id="mig-player"></div>
+      <div class="grid fill-row" style="gap:0 24px">
+        <div class="span-7"><div id="mig-map" class="chart h420"></div></div>
+        <div class="span-5"><div id="mig-bars" class="chart h420"></div></div>
+      </div>
+      <div class="source"><b data-i18n="source"></b> <span data-i18n="f36.src"></span></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== LABORATOIRE -->
+<section class="chapter stepped" id="lab">
+  <div class="chapter-head">
+    <div class="chapter-num">04<small data-i18n="lab.num"></small></div>
+    <div>
+      <h2 data-i18n="lab.h2"></h2>
+    </div>
+  </div>
+  <!-- Diaporama : 4.1 | 4.2 -->
+  <div class="steps">
+    <div class="step" data-step="1">
+      <div class="fig fig-step">
+      <div class="fig-label" data-n="4.1"></div>
+      <h3 data-i18n="f41.title"></h3>
+      <p class="sub" data-i18n="f41.sub"></p>
+      <svg id="chain" role="img"></svg>
+    </div>
+    </div>
+    <div class="step step-free" data-step="2">
+      <div class="fig fig-step">
+      <div class="fig-label" data-n="4.2"></div>
+      <h3 data-i18n="f42.title"></h3>
+      <!-- 1) modèles du récit  2) résultats de l'estimation  3) plus de spécifications -->
+      <div class="presets" id="presets"></div>
+      <div class="grid lab-results">
+        <div class="span-6">
+          <div class="verdict" id="lab-verdict"></div>
+          <table class="reg" id="lab-table"></table>
+        </div>
+        <div class="span-6">
+          <div class="fig-label" style="margin-top:6px" data-i18n="lab.rob"></div>
+          <div id="lab-rob" class="chart h300 chart-fill"></div>
+        </div>
+        <div class="span-6">
+          <div class="fig-label" data-i18n="lab.partial"></div>
+          <div id="lab-partial" class="chart h360 chart-fill"></div>
+        </div>
+        <div class="span-6">
+          <div class="fig-label" data-i18n="lab.resid"></div>
+          <div id="lab-resid" class="chart h360 chart-fill"></div>
+        </div>
+      </div>
+      <div class="lab-more" id="lab-more">
+        <div class="fig-label" data-i18n="lab.more"></div>
+      <div class="lab-form">
+        <div class="fld"><span data-i18n="lab.y"></span><select id="lab-y"></select></div>
+        <div class="fld wide"><span data-i18n="lab.xs"></span><div class="xs-list" id="lab-xs"></div></div>
+        <div class="fld"><span data-i18n="lab.focus"></span><select id="lab-focus"></select></div>
+        <div class="fld"><span data-i18n="lab.fe"></span><select id="lab-fe">
+          <option value="none" data-i18n="fe.none"></option><option value="entity" selected data-i18n="fe.entity"></option>
+          <option value="time" data-i18n="fe.time"></option><option value="twoway" data-i18n="fe.twoway"></option></select></div>
+        <div class="fld"><span data-i18n="lab.agg"></span><select id="lab-period"><option value="1" data-i18n="agg.1"></option><option value="5" data-i18n="agg.5"></option></select></div>
+        <div class="fld"><span data-i18n="lab.lag"></span><select id="lab-lag"><option value="0" data-i18n="lag.0"></option><option value="1" data-i18n="lag.1"></option><option value="5" data-i18n="lag.5"></option><option value="10" data-i18n="lag.10"></option></select></div>
+        <div class="fld"><span data-i18n="lab.period"></span><div style="display:flex;gap:6px" dir="ltr"><input type="number" id="lab-y0" value="1990" min="1960" max="2023" style="width:80px"><input type="number" id="lab-y1" value="2023" min="1960" max="2050" style="width:80px"></div></div>
+        <div class="fld fld-run"><button class="btn" id="lab-run" data-i18n="lab.run"></button></div>
+      </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================== SYNTHÈSE -->
+<section class="chapter stepped" id="synthese">
+  <div class="chapter-head">
+    <div class="chapter-num">05<small data-i18n="syn.num"></small></div>
+    <div>
+      <h2 id="profile-title" data-i18n="syn.h2"></h2>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="fig span-12 fig-full">
+      <div class="fig-label" data-n="5.1"></div>
+      <h3 data-i18n="f51.title"></h3>
+      <div id="profile" class="chart h560 chart-fill"></div>
+      <div class="source"><b data-i18n="sources"></b> <span data-i18n="f51.src"></span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap" data-i18n="footer"></div></footer>
+
+<script src="{{ url_for('static', filename='vendor/echarts.min.js') }}"></script>
+<script src="{{ url_for('static', filename='js/i18n.js') }}"></script>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

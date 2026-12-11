@@ -1,0 +1,266 @@
+code,iso2,name_en,region,income,is_country,region_fr,income_fr,name_fr
+ABW,AW,Aruba,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Aruba
+AFE,ZH,Africa Eastern and Southern,,,False,,,Africa Eastern and Southern
+AFG,AF,Afghanistan,Middle East & North Africa,Low income,True,Moyen-Orient & Afrique du Nord,Faible revenu,Afghanistan
+AFW,ZI,Africa Western and Central,,,False,,,Africa Western and Central
+AGO,AO,Angola,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Angola
+ALB,AL,Albania,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Albania
+AND,AD,Andorra,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Andorra
+ARB,1A,Arab World,,,False,,,Arab World
+ARE,AE,United Arab Emirates,Middle East & North Africa,High income,True,Moyen-Orient & Afrique du Nord,Revenu élevé,Émirats arabes unis
+ARG,AR,Argentina,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Argentine
+ARM,AM,Armenia,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Armenia
+ASM,AS,American Samoa,East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,American Samoa
+ATG,AG,Antigua and Barbuda,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Antigua and Barbuda
+AUS,AU,Australia,East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,Australie
+AUT,AT,Austria,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Autriche
+AZE,AZ,Azerbaijan,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Azerbaijan
+BDI,BI,Burundi,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Burundi
+BEL,BE,Belgium,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Belgique
+BEN,BJ,Benin,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Benin
+BFA,BF,Burkina Faso,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Burkina Faso
+BGD,BD,Bangladesh,South Asia,Lower middle income,True,Asie du Sud,Revenu intermédiaire inf.,Bangladesh
+BGR,BG,Bulgaria,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Bulgarie
+BHR,BH,Bahrain,Middle East & North Africa,High income,True,Moyen-Orient & Afrique du Nord,Revenu élevé,Bahrain
+BHS,BS,"Bahamas, The",Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,"Bahamas, The"
+BIH,BA,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Bosnia and Herzegovina
+BLR,BY,Belarus,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Belarus
+BLZ,BZ,Belize,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Belize
+BMU,BM,Bermuda,North America,High income,True,Amérique du Nord,Revenu élevé,Bermuda
+BOL,BO,Bolivia,Latin America & Caribbean,Lower middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire inf.,Bolivie
+BRA,BR,Brazil,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Brésil
+BRB,BB,Barbados,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Barbados
+BRN,BN,Brunei Darussalam,East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,Brunei Darussalam
+BTN,BT,Bhutan,South Asia,Lower middle income,True,Asie du Sud,Revenu intermédiaire inf.,Bhutan
+BWA,BW,Botswana,Sub-Saharan Africa,Upper middle income,True,Afrique subsaharienne,Revenu intermédiaire sup.,Botswana
+CAF,CF,Central African Republic,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Central African Republic
+CAN,CA,Canada,North America,High income,True,Amérique du Nord,Revenu élevé,Canada
+CEB,B8,Central Europe and the Baltics,,,False,,,Central Europe and the Baltics
+CHE,CH,Switzerland,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Suisse
+CHI,,Channel Islands,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Channel Islands
+CHL,CL,Chile,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Chili
+CHN,CN,China,East Asia & Pacific,Upper middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire sup.,Chine
+CIV,CI,Côte d'Ivoire,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Côte d'Ivoire
+CMR,CM,Cameroon,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Cameroun
+COD,CD,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,RD Congo
+COG,CG,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,"Congo, Rep."
+COL,CO,Colombia,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Colombie
+COM,KM,Comoros,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Comoros
+CPV,CV,Cabo Verde,Sub-Saharan Africa,Upper middle income,True,Afrique subsaharienne,Revenu intermédiaire sup.,Cabo Verde
+CRI,CR,Costa Rica,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Costa Rica
+CSS,S3,Caribbean small states,,,False,,,Caribbean small states
+CUB,CU,Cuba,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Cuba
+CUW,CW,Curaçao,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Curaçao
+CYM,KY,Cayman Islands,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Cayman Islands
+CYP,CY,Cyprus,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Chypre
+CZE,CZ,Czechia,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Tchéquie
+DEU,DE,Germany,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Allemagne
+DJI,DJ,Djibouti,Middle East & North Africa,Lower middle income,True,Moyen-Orient & Afrique du Nord,Revenu intermédiaire inf.,Djibouti
+DMA,DM,Dominica,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Dominica
+DNK,DK,Denmark,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Danemark
+DOM,DO,Dominican Republic,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Dominican Republic
+DZA,DZ,Algeria,Middle East & North Africa,Upper middle income,True,Moyen-Orient & Afrique du Nord,Revenu intermédiaire sup.,Algérie
+EAP,4E,East Asia & Pacific (excluding high income),,,False,,,East Asia & Pacific (excluding high income)
+EAR,V2,Early-demographic dividend,,,False,,,Early-demographic dividend
+EAS,Z4,East Asia & Pacific,,,False,,,East Asia & Pacific
+ECA,7E,Europe & Central Asia (excluding high income),,,False,,,Europe & Central Asia (excluding high income)
+ECS,Z7,Europe & Central Asia,,,False,,,Europe & Central Asia
+ECU,EC,Ecuador,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Ecuador
+EGY,EG,"Egypt, Arab Rep.",Middle East & North Africa,Lower middle income,True,Moyen-Orient & Afrique du Nord,Revenu intermédiaire inf.,Égypte
+EMU,XC,Euro area,,,False,,,Euro area
+ERI,ER,Eritrea,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Eritrea
+ESP,ES,Spain,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Espagne
+EST,EE,Estonia,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Estonie
+ETH,ET,Ethiopia,Sub-Saharan Africa,,True,Afrique subsaharienne,,Éthiopie
+EUU,EU,European Union,,,False,,,European Union
+FCS,F1,Fragile and conflict affected situations,,,False,,,Fragile and conflict affected situations
+FIN,FI,Finland,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Finlande
+FJI,FJ,Fiji,East Asia & Pacific,Upper middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire sup.,Fiji
+FRA,FR,France,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,France
+FRO,FO,Faroe Islands,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Faroe Islands
+FSM,FM,"Micronesia, Fed. Sts.",East Asia & Pacific,Lower middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire inf.,"Micronesia, Fed. Sts."
+GAB,GA,Gabon,Sub-Saharan Africa,Upper middle income,True,Afrique subsaharienne,Revenu intermédiaire sup.,Gabon
+GBR,GB,United Kingdom,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Royaume-Uni
+GEO,GE,Georgia,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Georgia
+GHA,GH,Ghana,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Ghana
+GIB,GI,Gibraltar,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Gibraltar
+GIN,GN,Guinea,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Guinea
+GMB,GM,"Gambia, The",Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,"Gambia, The"
+GNB,GW,Guinea-Bissau,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Guinea-Bissau
+GNQ,GQ,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,True,Afrique subsaharienne,Revenu intermédiaire sup.,Equatorial Guinea
+GRC,GR,Greece,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Grèce
+GRD,GD,Grenada,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Grenada
+GRL,GL,Greenland,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Greenland
+GTM,GT,Guatemala,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Guatemala
+GUM,GU,Guam,East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,Guam
+GUY,GY,Guyana,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Guyana
+HIC,XD,High income,,,False,,,High income
+HKG,HK,"Hong Kong SAR, China",East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,"Hong Kong SAR, China"
+HND,HN,Honduras,Latin America & Caribbean,Lower middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire inf.,Honduras
+HPC,XE,Heavily indebted poor countries (HIPC),,,False,,,Heavily indebted poor countries (HIPC)
+HRV,HR,Croatia,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Croatie
+HTI,HT,Haiti,Latin America & Caribbean,Lower middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire inf.,Haiti
+HUN,HU,Hungary,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Hongrie
+IBD,XF,IBRD only,,,False,,,IBRD only
+IBT,ZT,IDA & IBRD total,,,False,,,IDA & IBRD total
+IDA,XG,IDA total,,,False,,,IDA total
+IDB,XH,IDA blend,,,False,,,IDA blend
+IDN,ID,Indonesia,East Asia & Pacific,Upper middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire sup.,Indonésie
+IDX,XI,IDA only,,,False,,,IDA only
+IMN,IM,Isle of Man,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Isle of Man
+IND,IN,India,South Asia,Lower middle income,True,Asie du Sud,Revenu intermédiaire inf.,Inde
+IRL,IE,Ireland,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Irlande
+IRN,IR,"Iran, Islamic Rep.",Middle East & North Africa,Upper middle income,True,Moyen-Orient & Afrique du Nord,Revenu intermédiaire sup.,Iran
+IRQ,IQ,Iraq,Middle East & North Africa,Upper middle income,True,Moyen-Orient & Afrique du Nord,Revenu intermédiaire sup.,Irak
+ISL,IS,Iceland,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Islande
+ISR,IL,Israel,Middle East & North Africa,High income,True,Moyen-Orient & Afrique du Nord,Revenu élevé,Israël
+ITA,IT,Italy,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Italie
+JAM,JM,Jamaica,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Jamaica
+JOR,JO,Jordan,Middle East & North Africa,Lower middle income,True,Moyen-Orient & Afrique du Nord,Revenu intermédiaire inf.,Jordanie
+JPN,JP,Japan,East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,Japon
+KAZ,KZ,Kazakhstan,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Kazakhstan
+KEN,KE,Kenya,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Kenya
+KGZ,KG,Kyrgyz Republic,Europe & Central Asia,Lower middle income,True,Europe & Asie centrale,Revenu intermédiaire inf.,Kyrgyz Republic
+KHM,KH,Cambodia,East Asia & Pacific,Lower middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire inf.,Cambodia
+KIR,KI,Kiribati,East Asia & Pacific,Lower middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire inf.,Kiribati
+KNA,KN,St. Kitts and Nevis,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,St. Kitts and Nevis
+KOR,KR,"Korea, Rep.",East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,Corée du Sud
+KWT,KW,Kuwait,Middle East & North Africa,High income,True,Moyen-Orient & Afrique du Nord,Revenu élevé,Koweït
+LAC,XJ,Latin America & Caribbean (excluding high income),,,False,,,Latin America & Caribbean (excluding high income)
+LAO,LA,Lao PDR,East Asia & Pacific,Lower middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire inf.,Lao PDR
+LBN,LB,Lebanon,Middle East & North Africa,Lower middle income,True,Moyen-Orient & Afrique du Nord,Revenu intermédiaire inf.,Liban
+LBR,LR,Liberia,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Liberia
+LBY,LY,Libya,Middle East & North Africa,Upper middle income,True,Moyen-Orient & Afrique du Nord,Revenu intermédiaire sup.,Libya
+LCA,LC,St. Lucia,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,St. Lucia
+LCN,ZJ,Latin America & Caribbean,,,False,,,Latin America & Caribbean
+LDC,XL,Least developed countries: UN classification,,,False,,,Least developed countries: UN classification
+LIC,XM,Low income,,,False,,,Low income
+LIE,LI,Liechtenstein,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Liechtenstein
+LKA,LK,Sri Lanka,South Asia,Lower middle income,True,Asie du Sud,Revenu intermédiaire inf.,Sri Lanka
+LMC,XN,Lower middle income,,,False,,,Lower middle income
+LMY,XO,Low & middle income,,,False,,,Low & middle income
+LSO,LS,Lesotho,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Lesotho
+LTE,V3,Late-demographic dividend,,,False,,,Late-demographic dividend
+LTU,LT,Lithuania,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Lituanie
+LUX,LU,Luxembourg,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Luxembourg
+LVA,LV,Latvia,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Lettonie
+MAC,MO,"Macao SAR, China",East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,"Macao SAR, China"
+MAF,MF,St. Martin (French part),Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,St. Martin (French part)
+MAR,MA,Morocco,Middle East & North Africa,Lower middle income,True,Moyen-Orient & Afrique du Nord,Revenu intermédiaire inf.,Maroc
+MCO,MC,Monaco,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Monaco
+MDA,MD,Moldova,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Moldova
+MDG,MG,Madagascar,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Madagascar
+MDV,MV,Maldives,South Asia,Upper middle income,True,Asie du Sud,Revenu intermédiaire sup.,Maldives
+MEA,ZQ,"Middle East, North Africa, Afghanistan & Pakistan",,,False,,,"Middle East, North Africa, Afghanistan & Pakistan"
+MEX,MX,Mexico,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Mexique
+MHL,MH,Marshall Islands,East Asia & Pacific,Upper middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire sup.,Marshall Islands
+MIC,XP,Middle income,,,False,,,Middle income
+MKD,MK,North Macedonia,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,North Macedonia
+MLI,ML,Mali,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Mali
+MLT,MT,Malta,Middle East & North Africa,High income,True,Moyen-Orient & Afrique du Nord,Revenu élevé,Malte
+MMR,MM,Myanmar,East Asia & Pacific,Lower middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire inf.,Myanmar
+MNA,XQ,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",,,False,,,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+MNE,ME,Montenegro,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Montenegro
+MNG,MN,Mongolia,East Asia & Pacific,Upper middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire sup.,Mongolia
+MNP,MP,Northern Mariana Islands,East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,Northern Mariana Islands
+MOZ,MZ,Mozambique,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Mozambique
+MRT,MR,Mauritania,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Mauritania
+MUS,MU,Mauritius,Sub-Saharan Africa,Upper middle income,True,Afrique subsaharienne,Revenu intermédiaire sup.,Mauritius
+MWI,MW,Malawi,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Malawi
+MYS,MY,Malaysia,East Asia & Pacific,Upper middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire sup.,Malaisie
+NAC,XU,North America,,,False,,,North America
+NAM,,Namibia,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Namibia
+NCL,NC,New Caledonia,East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,New Caledonia
+NER,NE,Niger,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Niger
+NGA,NG,Nigeria,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Nigéria
+NIC,NI,Nicaragua,Latin America & Caribbean,Lower middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire inf.,Nicaragua
+NLD,NL,Netherlands,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Pays-Bas
+NOR,NO,Norway,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Norvège
+NPL,NP,Nepal,South Asia,Lower middle income,True,Asie du Sud,Revenu intermédiaire inf.,Népal
+NRU,NR,Nauru,East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,Nauru
+NZL,NZ,New Zealand,East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,Nouvelle-Zélande
+OED,OE,OECD members,,,False,,,OECD members
+OMN,OM,Oman,Middle East & North Africa,High income,True,Moyen-Orient & Afrique du Nord,Revenu élevé,Oman
+OSS,S4,Other small states,,,False,,,Other small states
+PAK,PK,Pakistan,Middle East & North Africa,Lower middle income,True,Moyen-Orient & Afrique du Nord,Revenu intermédiaire inf.,Pakistan
+PAN,PA,Panama,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Panama
+PER,PE,Peru,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Pérou
+PHL,PH,Philippines,East Asia & Pacific,Lower middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire inf.,Philippines
+PLW,PW,Palau,East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,Palau
+PNG,PG,Papua New Guinea,East Asia & Pacific,Lower middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire inf.,Papua New Guinea
+POL,PL,Poland,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Pologne
+PRE,V1,Pre-demographic dividend,,,False,,,Pre-demographic dividend
+PRI,PR,Puerto Rico (US),Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Puerto Rico (US)
+PRK,KP,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,True,Asie de l'Est & Pacifique,Faible revenu,Corée du Nord
+PRT,PT,Portugal,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Portugal
+PRY,PY,Paraguay,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Paraguay
+PSE,PS,West Bank and Gaza,Middle East & North Africa,Lower middle income,True,Moyen-Orient & Afrique du Nord,Revenu intermédiaire inf.,West Bank and Gaza
+PSS,S2,Pacific island small states,,,False,,,Pacific island small states
+PST,V4,Post-demographic dividend,,,False,,,Post-demographic dividend
+PYF,PF,French Polynesia,East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,French Polynesia
+QAT,QA,Qatar,Middle East & North Africa,High income,True,Moyen-Orient & Afrique du Nord,Revenu élevé,Qatar
+ROU,RO,Romania,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Roumanie
+RUS,RU,Russian Federation,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Russie
+RWA,RW,Rwanda,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Rwanda
+SAS,8S,South Asia,,,False,,,South Asia
+SAU,SA,Saudi Arabia,Middle East & North Africa,High income,True,Moyen-Orient & Afrique du Nord,Revenu élevé,Arabie saoudite
+SDN,SD,Sudan,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Soudan
+SEN,SN,Senegal,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Sénégal
+SGP,SG,Singapore,East Asia & Pacific,High income,True,Asie de l'Est & Pacifique,Revenu élevé,Singapour
+SLB,SB,Solomon Islands,East Asia & Pacific,Lower middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire inf.,Solomon Islands
+SLE,SL,Sierra Leone,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Sierra Leone
+SLV,SV,El Salvador,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,El Salvador
+SMR,SM,San Marino,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,San Marino
+SOM,SO,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Somalie
+SRB,RS,Serbia,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Serbia
+SSA,ZF,Sub-Saharan Africa (excluding high income),,,False,,,Sub-Saharan Africa (excluding high income)
+SSD,SS,South Sudan,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,South Sudan
+SSF,ZG,Sub-Saharan Africa,,,False,,,Sub-Saharan Africa
+SST,S1,Small states,,,False,,,Small states
+STP,ST,São Tomé and Principe,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,São Tomé and Principe
+SUR,SR,Suriname,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,Suriname
+SVK,SK,Slovak Republic,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Slovaquie
+SVN,SI,Slovenia,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Slovénie
+SWE,SE,Sweden,Europe & Central Asia,High income,True,Europe & Asie centrale,Revenu élevé,Suède
+SWZ,SZ,Eswatini,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Eswatini
+SXM,SX,Sint Maarten (Dutch part),Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Sint Maarten (Dutch part)
+SYC,SC,Seychelles,Sub-Saharan Africa,High income,True,Afrique subsaharienne,Revenu élevé,Seychelles
+SYR,SY,Syrian Arab Republic,Middle East & North Africa,Low income,True,Moyen-Orient & Afrique du Nord,Faible revenu,Syrie
+TCA,TC,Turks and Caicos Islands,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Turks and Caicos Islands
+TCD,TD,Chad,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Tchad
+TEA,T4,East Asia & Pacific (IDA & IBRD),,,False,,,East Asia & Pacific (IDA & IBRD)
+TEC,T7,Europe & Central Asia (IDA & IBRD),,,False,,,Europe & Central Asia (IDA & IBRD)
+TGO,TG,Togo,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Togo
+THA,TH,Thailand,East Asia & Pacific,Upper middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire sup.,Thaïlande
+TJK,TJ,Tajikistan,Europe & Central Asia,Lower middle income,True,Europe & Asie centrale,Revenu intermédiaire inf.,Tajikistan
+TKM,TM,Turkmenistan,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Turkmenistan
+TLA,T2,Latin America & Caribbean (IDA & IBRD),,,False,,,Latin America & Caribbean (IDA & IBRD)
+TLS,TL,Timor-Leste,East Asia & Pacific,Lower middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire inf.,Timor-Leste
+TMN,T3,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",,,False,,,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)"
+TON,TO,Tonga,East Asia & Pacific,Upper middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire sup.,Tonga
+TSA,T5,South Asia (IDA & IBRD),,,False,,,South Asia (IDA & IBRD)
+TSS,T6,Sub-Saharan Africa (IDA & IBRD),,,False,,,Sub-Saharan Africa (IDA & IBRD)
+TTO,TT,Trinidad and Tobago,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Trinidad and Tobago
+TUN,TN,Tunisia,Middle East & North Africa,Lower middle income,True,Moyen-Orient & Afrique du Nord,Revenu intermédiaire inf.,Tunisie
+TUR,TR,Türkiye,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Turquie
+TUV,TV,Tuvalu,East Asia & Pacific,Upper middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire sup.,Tuvalu
+TZA,TZ,Tanzania,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Tanzanie
+UGA,UG,Uganda,Sub-Saharan Africa,Low income,True,Afrique subsaharienne,Faible revenu,Ouganda
+UKR,UA,Ukraine,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Ukraine
+UMC,XT,Upper middle income,,,False,,,Upper middle income
+URY,UY,Uruguay,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Uruguay
+USA,US,United States,North America,High income,True,Amérique du Nord,Revenu élevé,États-Unis
+UZB,UZ,Uzbekistan,Europe & Central Asia,Lower middle income,True,Europe & Asie centrale,Revenu intermédiaire inf.,Ouzbékistan
+VCT,VC,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,True,Amérique latine & Caraïbes,Revenu intermédiaire sup.,St. Vincent and the Grenadines
+VEN,VE,"Venezuela, RB",Latin America & Caribbean,,True,Amérique latine & Caraïbes,,Venezuela
+VGB,VG,British Virgin Islands,Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,British Virgin Islands
+VIR,VI,Virgin Islands (US),Latin America & Caribbean,High income,True,Amérique latine & Caraïbes,Revenu élevé,Virgin Islands (US)
+VNM,VN,Viet Nam,East Asia & Pacific,Lower middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire inf.,Viêt Nam
+VUT,VU,Vanuatu,East Asia & Pacific,Lower middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire inf.,Vanuatu
+WLD,1W,World,,,False,,,Monde
+WSM,WS,Samoa,East Asia & Pacific,Upper middle income,True,Asie de l'Est & Pacifique,Revenu intermédiaire sup.,Samoa
+XKX,XK,Kosovo,Europe & Central Asia,Upper middle income,True,Europe & Asie centrale,Revenu intermédiaire sup.,Kosovo
+YEM,YE,"Yemen, Rep.",Middle East & North Africa,Low income,True,Moyen-Orient & Afrique du Nord,Faible revenu,Yémen
+ZAF,ZA,South Africa,Sub-Saharan Africa,Upper middle income,True,Afrique subsaharienne,Revenu intermédiaire sup.,Afrique du Sud
+ZMB,ZM,Zambia,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Zambia
+ZWE,ZW,Zimbabwe,Sub-Saharan Africa,Lower middle income,True,Afrique subsaharienne,Revenu intermédiaire inf.,Zimbabwe
